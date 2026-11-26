@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /videojuegos/{videojuegoId} {
+      allow read, delete: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.resource.data.id == videojuegoId
+        && request.resource.data.keys().hasAll([
+          'id',
+          'titulo',
+          'descripcion',
+          'imagenUrl',
+          'genero',
+          'plataforma'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'id',
+          'titulo',
+          'descripcion',
+          'imagenUrl',
+          'genero',
+          'plataforma'
+        ])
+        && request.resource.data.titulo is string
+        && request.resource.data.descripcion is string
+        && request.resource.data.imagenUrl is string
+        && request.resource.data.genero is string
+        && request.resource.data.plataforma is string;
+    }
+  }
+}

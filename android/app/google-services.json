@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365428097689",
+    "project_id": "tp5-final-castro-5lc",
+    "storage_bucket": "tp5-final-castro-5lc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365428097689:android:4aeff412678261a1ca2e08",
+        "android_client_info": {
+          "package_name": "com.example.tp5_final_castro_5lc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR9mIB4rrIUWAHGKeLXaG-iINZ1bit4RY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
